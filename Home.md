@@ -25,7 +25,7 @@ A music player for the YouTube Music catalogue. No ads, no account required, no 
 
 ## Building it
 
-Legato is GPL-3.0 and builds with Gradle. [Getting started](Developer/Getting-started) puts a debug apk on a phone, [Building](Developer/Building) covers release builds, signing and the version, and [Contributing](Developer/Contributing) covers the shape of a change.
+Legato is GPL-3.0 and builds with Gradle. [CONTRIBUTING.md](https://github.com/grayguava/legato/blob/main/CONTRIBUTING.md) has the setup, the tests and the commit rules; [docs/](https://github.com/grayguava/legato/tree/main/docs) has the module layout and the release process.
 
 ## Help
 

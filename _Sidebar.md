@@ -10,9 +10,3 @@
 - [Defaults](Defaults)
 - [Troubleshooting](Troubleshooting)
 - [Privacy and FAQ](Privacy-and-FAQ)
-
-### Developer
-
-- [Getting started](Developer/Getting-started)
-- [Building](Developer/Building)
-- [Contributing](Developer/Contributing)
