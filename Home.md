@@ -4,20 +4,15 @@ A music player for the YouTube Music catalogue. No ads, no account required, no 
 
 ![The artist page, lyrics and player side by side](https://raw.githubusercontent.com/grayguava/legato/main/assets/mockups/main_demo.webp)
 
-## What you need
-
-- Android 8.0 (API 26) or newer, on a phone or tablet.
-- A connection to stream. Music stored on the phone plays without one.
-
 ## Install
 
 1. Open [Releases](https://github.com/grayguava/legato/releases).
 2. Download `legato_<version>_arm64-v8a.apk` for most phones. Take `armeabi-v7a` for older 32-bit phones, `x86_64` for emulators, or `universal` if you are not sure.
 3. Open the file and let Android install it.
 
-The full steps, checksums and the updater are on [Installing and updating](Installing-and-Updates).
+[Installing and updating](Installing-and-Updates) covers the other apks, checksums and the updater built into the app.
 
-## Getting around
+## Using it
 
 | You want | Go to |
 | --- | --- |
@@ -28,17 +23,13 @@ The full steps, checksums and the updater are on [Installing and updating](Insta
 | Your profile or a Google account | The account button on Home |
 | A newer version of the app | Settings, About, Updates |
 
-## What it does
+## Building it
 
-- Plays the YouTube Music catalogue: search, browse, radio, playlists, likes and a local music library.
-- Lyrics with per-line sync, romanization, and sources you order yourself.
-- A queue with shuffle, smart shuffle and repeat, reorderable while shuffle is off.
-- A local profile with a name and photo, plus optional Google accounts for your likes and playlists.
-- An updater that downloads a release, verifies it against the published SHA-256 and installs it.
+Legato is GPL-3.0 and builds with Gradle. [Getting started](Developer/Getting-started) puts a debug apk on a phone, [Building](Developer/Building) covers release builds, signing and the version, and [Contributing](Developer/Contributing) covers the shape of a change.
 
 ## Help
 
-Start with [Troubleshooting](Troubleshooting). If that does not cover it, open an issue on GitHub and attach the log from Settings, About, Export diagnostics.
+Start with [Troubleshooting](Troubleshooting). If that does not cover it, open an issue on [GitHub](https://github.com/grayguava/legato/issues) and attach the log from Settings, About, Export diagnostics.
 
 ## License
 
