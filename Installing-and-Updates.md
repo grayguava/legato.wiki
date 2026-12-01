@@ -48,20 +48,7 @@ There is no separate update server and no manifest file. The GitHub release is t
 
 ## What a download checks
 
-The file streams into a `.part` file and is hashed as it arrives. It only takes the update's real name when all of these agree:
-
-- the release's SHA-256 matches the bytes on disk;
-- the package is the one the installed app expects;
-- the version is newer than the installed one;
-- the signing key matches the installed app.
-
-A file that fails any of these is deleted, and the page says which check failed.
-
-## Debug builds
-
-A debug build installs as a separate app with package `com.grayguava.legato.debug`, so it can sit beside a release install. It reports version 0.0.1, so every published release looks newer and the whole flow can be walked without publishing a version.
-
-A debug build accepts the release apk and skips the signing comparison it cannot win, but Android still refuses to install it over the debug build: the keys differ. That refusal is expected, and the app reports it as a signature mismatch.
+The file streams into a `.part` file and is hashed as it arrives. It only becomes an install when the release's SHA-256 matches the bytes on disk, the file is newer than the installed Legato, and it carries the same signing key. A file that fails a check is deleted, and the page says which check failed.
 
 ## If Android blocks the install
 

@@ -23,7 +23,6 @@ Signing in happens on Google's own page inside the app. Only the session cookies
 - **Add another account** opens Google's add-session page, so the account already signed in is not handed back.
 - Each saved row shows its photo, name and address. Tap a row to switch to it; the active one carries a tick.
 - Each row has its own red **Sign out**. Signing out of one account leaves the others and the local profile alone.
-- Accounts are told apart by the cookies that name their session, so two sign-ins do not overwrite each other.
 
 The sign-in page is a web view that resolves names inside Chromium, so the [IPv4 only](Network) switch does not apply to it.
 

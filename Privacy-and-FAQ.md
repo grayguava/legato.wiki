@@ -12,7 +12,7 @@ What leaves the phone, and only when it needs to:
 - A request to `api.github.com` when the app checks for a release, and a download from GitHub when you accept one.
 - Nothing else.
 
-The local profile, settings, history and caches stay in the app's own storage. The updater checks the downloaded apk against the release's SHA-256, its package name, its version and the signing key before Android is asked to install it.
+The local profile, settings, history and caches stay in the app's own storage. The updater checks the downloaded apk against the release's SHA-256, its version and its signing key before Android is asked to install it.
 
 ## Permissions
 
@@ -39,10 +39,6 @@ Legato does not ask for location, contacts, camera or microphone.
 **Does it work offline?** Music stored on the phone plays without a connection. The song cache keeps tracks you have played so replaying them does not fetch them again; it is a cache, not a download manager.
 
 **Will I lose my data when updating?** No. An update installs over the old app with the same signing key and keeps settings, likes, playlists and the cache.
-
-**Why does the app say version 0.0.1?** That is a debug build. Release builds show the version from the release.
-
-**Can a debug build and a release install coexist?** Yes. They are separate apps with separate packages and data.
 
 **Why does an update check happen without asking?** If **Check for updates on startup** is on, the app asks GitHub at most every 15 minutes. A failure is silent; only a manual check shows an error.
 

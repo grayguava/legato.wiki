@@ -17,7 +17,7 @@ Settings, About, Updates reports what went wrong in the row it failed on. The me
 | This phone doesn't have room for the download. | Not enough free space for the apk. | Free space or clear the APK cache, then retry. |
 | The release's file is not newer than this build. Nothing was changed. | The installed version is the same or newer. | Nothing to do. |
 | The release is for the installed Legato, not this build. Install a release build to update it. | The installed package is not the one the release ships. | Install the release apk by hand. |
-| This build is signed with a different key than the release. Install it from the release page instead. | The installed app is a debug or self-built copy. | Keep it, or uninstall it first. Uninstalling removes app data. |
+| This build is signed with a different key than the release. Install it from the release page instead. | The installed copy was not signed with this project's release key. | Keep it, or uninstall it first. Uninstalling removes app data. |
 | Android didn't install it. Check that installs from this app are allowed and try again. | The package installer refused. | Allow **Install unknown apps** for Legato, then install again. |
 
 ## Installing by hand
