@@ -25,7 +25,7 @@ The subject says what changed for a listener or a developer. The body says why, 
 Two rules keep the wiki and the code in step:
 
 - A change in behaviour edits its user page in the same change.
-- A change in the build, the toolchain or the release edits [Building](Building) or [Getting started](Getting-started).
+- A change in the build, the toolchain or the release edits [Building](Developer/Building) or [Getting started](Developer/Getting-started).
 
 Internals stay out of the wiki. Module contracts, protocols and the glass model belong in `docs/` next to the code, or in the KDoc of the declaration they describe, so they cannot drift away from the commit that changed them.
 
@@ -33,4 +33,4 @@ Internals stay out of the wiki. Module contracts, protocols and the glass model 
 
 Open an issue with what you did, what you expected and what happened. Attach the log from Settings, About, Export diagnostics; it holds the app's own log and no listening history or account data.
 
-Do not report a signature refusal after installing a debug build over a release build. That is Android doing its job; see [Building](Building).
+Do not report a signature refusal after installing a debug build over a release build. That is Android doing its job; see [Building](Developer/Building).
