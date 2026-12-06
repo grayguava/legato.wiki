@@ -1,5 +1,3 @@
-# Glass and appearance
-
 Settings, **Appearance** holds the glass. **Motion** holds animation and refresh rate.
 
 ## Glass style
