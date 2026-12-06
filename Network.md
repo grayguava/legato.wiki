@@ -19,6 +19,7 @@ It applies to streaming, lyrics, artwork and the updater. It does not apply to t
 - **Audio sources**: the YouTube Music API, the audio redirect, thumbnails and artist images.
 - **Lyrics sources**: the providers you have enabled, in your order.
 - **Cover art sources**: the providers you have enabled.
+- **Updates**: the GitHub release feed, the download page and the release assets.
 - **Miscellaneous**: Google accounts, Google sign-in, SponsorBlock and the lyrics translation endpoint.
 
 Each line shows the target, its host, the HTTP status and the result. The summary counts how many hosts were reachable.

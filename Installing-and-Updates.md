@@ -33,16 +33,19 @@ The app does the same check on anything it downloads, so this is only for files 
 
 ## Updating from the app
 
-Settings, About, Updates. The page shows the installed version and one action for the state it is in.
+Settings, About, Updates. A table at the top gives the app version, Android version, API level and CPU architecture; under it is one action for the state the updater is in.
 
 - **Check for updates** asks GitHub for the latest published release.
 - **Download vX** fetches the apk for the phone's architecture, or the universal build when nothing matches. Bytes, a percentage and a bar show progress.
 - **Install vX** hands the downloaded file to Android's package installer.
-- **Clear APK cache** gives the downloaded file back and changes nothing else.
+- **Try again** repeats whichever step failed, with the reason under it.
+- **Clear update cache** gives the downloaded file and its notes back and changes nothing else.
 
 The startup switch on the same page runs a check when the app opens, at most every 15 minutes. A failed startup check stays silent; only a manual check puts an error on screen.
 
-When a newer release is known, Home offers it once, with the size and what installing keeps. **Later** puts that version off; a newer one asks again. The account button on Home, Explore and Library wears a dot while an update is known, and **See update** opens the Updates page directly.
+When a newer release is known, Home offers it once, with the size and what installing keeps. **Later** puts that version off; a newer one asks again. The account button on Home and Library wears a dot while an update is known, and **See update** opens the Updates page directly.
+
+After the app is updated, a one-time **What's new** popup shows that release's notes. It asks for them again when the release page can be reached, falls back to the copy the update kept, and stays quiet on a first install.
 
 There is no separate update server and no manifest file. The GitHub release is the feed.
 

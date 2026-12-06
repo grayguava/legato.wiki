@@ -17,11 +17,20 @@ A music player for the YouTube Music catalogue. No ads, no account required, no 
 | You want | Go to |
 | --- | --- |
 | Your likes, playlists and recent music | Library, in the bottom dock |
-| Search or browse the catalogue | Explore |
+| Moods, genres, charts and new releases | Home |
+| Search the catalogue | The search button beside the dock, or in the rail on wide screens |
 | A setting | Settings, then the magnifier to search across every page |
 | The player | Pull the mini player up |
-| Your profile or a Google account | The account button on Home |
+| Your profile or a Google account | The account button on Home or Library |
 | A newer version of the app | Settings, About, Updates |
+
+## Home and Library
+
+Home carries **Find your mood**, your top artists, new albums and singles, genres and charts; **Show all** on a row opens the rest. Browsing lives there now, so there is no separate Explore tab.
+
+Library holds your own music. Its collections row has **Replay**, **Recents**, **On this phone** and **Cached songs**; below the line are playlists, led by **New playlist** and the pink **Liked Music** card.
+
+**Liked Music** is one page. Signed in, **Local** and **YouTube Music** switch between this phone's likes and the account's, and **Sync to YouTube Music** moves a like across once the account has it. With sync off, each tab keeps its own list: turning it off never copies the account's likes into Local, and songs from local files never leave Local.
 
 ## Building it
 

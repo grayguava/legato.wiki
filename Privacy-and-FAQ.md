@@ -9,7 +9,7 @@ Signing in is optional and only reaches your own likes and playlists. Streams an
 What leaves the phone, and only when it needs to:
 
 - Streaming audio, artwork and catalogue answers from YouTube and the lyric and cover providers you have enabled.
-- A request to `api.github.com` when the app checks for a release, and a download from GitHub when you accept one.
+- A request to `api.github.com` when the app checks for a release, and a download from GitHub's release hosts when you accept one.
 - Nothing else.
 
 The local profile, settings, history and caches stay in the app's own storage. The updater checks the downloaded apk against the release's SHA-256, its version and its signing key before Android is asked to install it.

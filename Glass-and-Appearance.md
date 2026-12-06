@@ -4,7 +4,7 @@ Settings, **Appearance** holds the glass. **Motion** holds animation and refresh
 
 ## Glass style
 
-One pill picks the layer every sheet, menu, dock and card is drawn with.
+One pill picks the layer every panel, menu, dock and card is drawn with.
 
 - **Static** draws solid iOS charcoal surfaces (#1C1C1E). It is the cheapest and looks the same on every device.
 - **Dynamic blur** blurs the app's surfaces over static colours, without the liquid lens. The blur needs Android 12 or newer; below that it falls back to solid fills.
@@ -23,6 +23,10 @@ Pages blur and fade as they scroll under the status bar. Turning it off leaves t
 - **Reduce animation** freezes decorative motion and simplifies the player and lyric transitions.
 - **High performance mode** asks for the screen's fastest refresh rate while the app is open.
 
-## Menus and sheets
+## Menus and popups
 
-Every menu dims the page behind it and lifts the pressed row or card above the dim, so a long press shows what it is for. Sheets share one set of chrome: a grabber, a title, 16dp insets, and a short exit with no bounce. All three glass modes use the same chrome with different materials.
+Menus are the app's own glass panel, grown beside the button or row that opened it. The page dims, and the pressed item lifts above the dim, so the panel shows what it belongs to. The player's menu uses the same panel.
+
+Popups are iOS-style alert cards in the middle of the screen: a title and message above a hairline, buttons in a row below, and an outside tap or Back closes them. Nothing rises from the bottom of the screen.
+
+All three glass modes use the same shapes with different materials.

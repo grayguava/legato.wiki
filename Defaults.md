@@ -17,12 +17,14 @@ These are what a fresh install starts with. An existing install keeps its saved 
 - Hide song status: off.
 - Player beside the page on large screens: on.
 - Lyrics preview on the cover: on.
+- Cover sources: Apple Music, YouTube Music, Deezer and Cover Art Archive, in that order, all on.
 
 ## Lyrics
 
 - Synced lyrics: on.
 - Blur unfocused lyrics: off.
 - Lyrics take the screen: on.
+- Lyric preview while seeking: on.
 - Romanized lyrics: off.
 - Prioritize word-by-word lyrics: on.
 - Every lyric provider enabled, in the app's own order.
@@ -59,7 +61,7 @@ These are what a fresh install starts with. An existing install keeps its saved 
 - Hide explicit content: off.
 - Song cache limit: 512 MB.
 - Show the cached songs folder: on.
-- Separate Explore tab: on.
+- Sync to YouTube Music: off.
 - Wide-screen layout: on.
 - Check for updates on startup: on.
 - IPv4 only: off.

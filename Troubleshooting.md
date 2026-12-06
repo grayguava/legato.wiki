@@ -14,7 +14,7 @@ Settings, About, Updates reports what went wrong in the row it failed on. The me
 | The release's checksum file couldn't be downloaded. Check the connection and try again. | The checksum asset itself did not answer. | Retry. If it keeps failing, download and verify by hand. |
 | The download didn't match the release's checksum, so it was deleted. Try again. | The bytes changed in transit or the published hash is wrong. | Retry once. If it repeats, do not install that file. |
 | The transfer stopped partway. Try again. | The connection dropped during the download. | Retry on a stable connection. |
-| This phone doesn't have room for the download. | Not enough free space for the apk. | Free space or clear the APK cache, then retry. |
+| This phone doesn't have room for the download. | Not enough free space for the apk. | Free space or use **Clear update cache** on the Updates page, then retry. |
 | The release's file is not newer than this build. Nothing was changed. | The installed version is the same or newer. | Nothing to do. |
 | The release is for the installed Legato, not this build. Install a release build to update it. | The installed package is not the one the release ships. | Install the release apk by hand. |
 | This build is signed with a different key than the release. Install it from the release page instead. | The installed copy was not signed with this project's release key. | Keep it, or uninstall it first. Uninstalling removes app data. |

@@ -21,13 +21,17 @@ The player has three panes, switched by the buttons at the top: **Cover**, **Lyr
 ## Lyrics
 
 - Tap a synced line to seek to it.
-- Long-press the words for a lyric card. On synced lyrics, pick the lines first and then Share; on plain lyrics the whole song goes on the card.
+- Long-press the words for a lyric card. On synced lyrics, pick the lines first and then Share; on plain lyrics the whole song goes on the card. Sharing opens the app's own popup with the card as it will look, a **Story** / **Card** switch, and **Save**, **Share** and **Close**.
 - Swipe the words sideways to skip: left for the next track, right for the previous one.
 - With **Lyrics take the screen** on, the controls slide away after a few seconds untouched and come back on a tap.
 - **Romanized lyrics** turns on transliteration for synced words in another script, from the button in the top corner.
-- **Lyrics offset** shifts the words for the current song, earlier or later, and can reset them.
+- **Lyrics offset** is a page of the player's **…** menu: it shifts the words for the current song in ±0.1 s and ±0.5 s steps, and can reset them.
 
 Lyrics come from the providers in Settings, Lyrics, Lyrics sources, in the order you set. The player's menu can also change the source for the current song.
+
+## Player menu
+
+The **…** button opens the app's own panel beside the player. Besides the song's actions, it holds two pages: the **sleep timer** (the countdown, **+5 min** and **Turn off**) and **Lyrics offset**.
 
 ## On the player
 
