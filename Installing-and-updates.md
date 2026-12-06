@@ -1,5 +1,3 @@
-# Installing and updating
-
 ## Which apk
 
 Every release publishes four apks. They are the same app, built for different chips.
