@@ -1,5 +1,3 @@
-# Player and lyrics
-
 Pull the mini player up to open it. Drag the player down to close it again.
 
 The player has three panes, switched by the buttons at the top: **Cover**, **Lyrics** and **Queue**.
