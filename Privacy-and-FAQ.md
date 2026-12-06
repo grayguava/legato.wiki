@@ -1,5 +1,3 @@
-# Privacy and FAQ
-
 ## Privacy
 
 No ads, no account required, no telemetry. Legato ships no analytics SDK, no crash reporter and no usage counter, and there is no switch that turns one on later. Nothing about your listening is collected, and there is no Legato server in the path.
