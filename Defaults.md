@@ -1,5 +1,3 @@
-# Defaults
-
 These are what a fresh install starts with. An existing install keeps its saved settings; changing a default never changes a choice you already made.
 
 ## Appearance and motion
