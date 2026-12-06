@@ -1,5 +1,3 @@
-# Legato
-
 A music player for the YouTube Music catalogue. No ads, no account required, no telemetry.
 
 ![The artist page, lyrics and player side by side](https://raw.githubusercontent.com/grayguava/legato/main/assets/mockups/main_demo.webp)
