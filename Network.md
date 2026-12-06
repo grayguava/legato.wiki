@@ -1,5 +1,3 @@
-# Network
-
 Settings, App, Network.
 
 ## Connection
