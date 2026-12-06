@@ -1,5 +1,3 @@
-# Accounts
-
 Legato works without an account. Signing in is only for your own likes, playlists and the items Google keeps for you.
 
 Settings, Accounts and services holds both kinds of identity: the local profile at the top, Google accounts below it.
