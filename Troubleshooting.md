@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Updating
 
 Settings, About, Updates reports what went wrong in the row it failed on. The messages below are the app's own words.
