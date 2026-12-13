@@ -34,7 +34,7 @@ Legato does not ask for location, contacts, camera or microphone.
 
 **Does Legato host or provide music?** No. It plays the catalogue's streams, the public ones or the ones your signed-in account can reach. It hosts nothing and uploads nothing.
 
-**Does it work offline?** Music stored on the phone plays without a connection. The song cache keeps tracks you have played so replaying them does not fetch them again; it is a cache, not a download manager.
+**Does it work offline?** Yes. Keep a song, a playlist or an album on the phone from its menu or page (**Downloaded songs** in Library), and it plays with no connection; the quality is set per network in Settings, Audio quality. The song cache also keeps tracks you have played so replaying them does not fetch them again.
 
 **Will I lose my data when updating?** No. An update installs over the old app with the same signing key and keeps settings, likes, playlists and the cache.
 

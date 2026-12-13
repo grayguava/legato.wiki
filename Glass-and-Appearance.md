@@ -6,9 +6,14 @@ One pill picks the layer every panel, menu, dock and card is drawn with.
 
 - **Static** draws solid iOS charcoal surfaces (#1C1C1E). It is the cheapest and looks the same on every device.
 - **Dynamic blur** blurs the app's surfaces over static colours, without the liquid lens. The blur needs Android 12 or newer; below that it falls back to solid fills.
-- **Liquid Glass** is Apple's layer: softly frosted, with edges that bend the light and a bright rim. It needs Android 13 or newer. On an older phone the row says so and the app draws Dynamic blur instead.
+- **Liquid Glass** is Apple's layer: an 8dp frost, a gentle colour lift and a shallow lens under a flat tint, with depth shading and a colour fringe at the bend. It needs Android 13 or newer. On an older phone the row says so and the app draws Dynamic blur instead.
 
 The row names what the current layer does. Choosing a mode also keeps the old "Liquid Glass" and "Reduce dynamic blur" flags in step, so a backup or an older install reads the same choice.
+
+Two switches sit under it:
+
+- **Glass performance mode** (only while Liquid Glass is on) drops the lens bend for a wider 16dp frost. Same tint and rim, lighter on the GPU — for phones that feel the refraction shader.
+- **Reduce dynamic blur** draws solid fills whatever layer is chosen; the choice underneath is kept. It is a performance and accessibility fallback, not a fourth mode.
 
 The player keeps its artwork and its colours in every mode. Only the app chrome changes.
 

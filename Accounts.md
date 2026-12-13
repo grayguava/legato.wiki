@@ -26,8 +26,8 @@ The sign-in page is a web view that resolves names inside Chromium, so the [IPv4
 
 ## Listening history
 
-Replay, Wrapped and Recents are built from what you play. Their page is Settings, Listening history.
+Replay and Wrapped are built from what you play. Their page is Settings, Listening history.
 
 - **Sync listening history** sends plays to the signed-in account.
 - **Pause account sync** stops sending without losing local history.
-- **Clear listening history** removes Recents, Replay and Wrapped from the phone. Likes, playlists and downloads stay.
+- **Clear listening history** removes Replay and Wrapped from the phone. Likes, playlists and downloads stay.

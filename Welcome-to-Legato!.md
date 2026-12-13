@@ -17,7 +17,7 @@ A music player for the YouTube Music catalogue. No ads, no account required, no 
 | Your likes, playlists and recent music | Library, in the bottom dock |
 | Moods, genres, charts and new releases | Home |
 | Search the catalogue | The search button beside the dock, or in the rail on wide screens |
-| A setting | Settings, then the magnifier to search across every page |
+| A setting | Settings, then the search box under the title |
 | The player | Pull the mini player up |
 | Your profile or a Google account | The account button on Home or Library |
 | A newer version of the app | Settings, About, Updates |
@@ -26,7 +26,11 @@ A music player for the YouTube Music catalogue. No ads, no account required, no 
 
 Home carries **Find your mood**, your top artists, new albums and singles, genres and charts; **Show all** on a row opens the rest. Browsing lives there now, so there is no separate Explore tab.
 
-Library holds your own music. Its collections row has **Replay**, **Recents**, **On this phone** and **Cached songs**; below the line are playlists, led by **New playlist** and the pink **Liked Music** card.
+Library holds your own music. Plain rows under the title lead to **Replay**, **On this phone**, **Cached songs** and **Downloaded songs**; below the second line are playlists — **New playlist** first, then the pink **Liked Music** card, then yours — shown as cards or rows, switched by the **Grid** / **List** control beside the heading.
+
+A song joins a playlist from its own menu (**Add to playlist**); there is no in-playlist add-songs browser. **New playlist** can also **Import**: paste a YouTube Music playlist link and a copy is made on this phone, songs in order, opened for you. A playlist that lives only here has no share entry until it is on YouTube Music.
+
+Downloads live in Library too: keep a song from its menu or a whole playlist from its page, and it plays with no connection. **Settings, Audio quality** sets the quality per network and how many songs fetch together; a playlist's download button pauses and resumes the lot.
 
 **Liked Music** is one page. Signed in, **Local** and **YouTube Music** switch between this phone's likes and the account's, and **Sync to YouTube Music** moves a like across once the account has it. With sync off, each tab keeps its own list: turning it off never copies the account's likes into Local, and songs from local files never leave Local.
 

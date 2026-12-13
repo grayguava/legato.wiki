@@ -3,6 +3,8 @@ These are what a fresh install starts with. An existing install keeps its saved 
 ## Appearance and motion
 
 - Glass style: **Dynamic blur**. Below Android 12 it draws solid.
+- Glass performance mode: off.
+- Reduce dynamic blur: off.
 - Frosted top edge: on.
 - Sharper album covers: on.
 - Show stats for nerds: off.
@@ -44,6 +46,9 @@ These are what a fresh install starts with. An existing install keeps its saved 
 
 ## Sound and output
 
+- Downloads on Wi-Fi: best available.
+- Downloads on mobile data: normal (about 128 kbps); a download started on mobile data is smaller, not refused.
+- Parallel downloads: 2 at once (0, 2, 4, 6 or 8). 0 still lets one fetch run so downloads never stall.
 - Loudness normalization: off.
 - Normalize on the phone speaker: off.
 - Clarity: off.
@@ -57,7 +62,7 @@ These are what a fresh install starts with. An existing install keeps its saved 
 ## Library and updates
 
 - Hide explicit content: off.
-- Song cache limit: 512 MB.
+- Song cache limit: 1 GB.
 - Show the cached songs folder: on.
 - Sync to YouTube Music: off.
 - Wide-screen layout: on.

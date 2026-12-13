@@ -41,7 +41,7 @@ Settings, About, Updates. A table at the top gives the app version, Android vers
 
 The startup switch on the same page runs a check when the app opens, at most every 15 minutes. A failed startup check stays silent; only a manual check puts an error on screen.
 
-When a newer release is known, Home offers it once, with the size and what installing keeps. **Later** puts that version off; a newer one asks again. The account button on Home and Library wears a dot while an update is known, and **See update** opens the Updates page directly.
+When a newer release is known, Home offers it once, with the size and what installing keeps. **Later** puts that version off; a newer one asks again. **See update** opens the Updates page directly.
 
 After the app is updated, a one-time **What's new** popup shows that release's notes. It asks for them again when the release page can be reached, falls back to the copy the update kept, and stays quiet on a first install.
 
